@@ -19,25 +19,28 @@
 
 ## Why you should use Kubernetes?
 * Kubernetes allows you to deploy cloud-native applications anywhere and manage them exactly as you like everywhere.
-   #### Better management through modularity.
-       Containers allow applications to be decomposed into smaller parts with clear separation of concerns.
+   * Better management through modularity.
+       * Containers allow applications to be decomposed into smaller parts with clear separation of concerns.
 
-   #### Deploying and updating software at scale.
-       Devops emerged as a method to speed the process of building, testing, and releasing software. Its corollary has been a shift in emphasis from managing infrastructure to managing how software is deployed and updated at scale. Most infrastructure frameworks don’t support this model, but Kubernetes does, in part through Kubernetes Controllers. Thanks to controllers, it’s easy to use infrastructure to manage the application lifecycle.
+   * Deploying and updating software at scale.
+      * DevOps emerged as a method to speed the process of building, testing, and releasing software. Its emphasis from managing infrastructure to managing how software is deployed and updated at scale. Most infrastructure frameworks don’t support this model, but Kubernetes does, in part through Kubernetes Controllers.
 
-Scalability. Software can be deployed for the first time in a scale-out manner across Pods, and deployments can be scaled in or out at any time.
-Visibility. Identify completed, in-process, and failing deployments with status querying capabilities.
-Time savings. Pause a deployment at any time and resume it later.
-Version control. Update deployed Pods using newer versions of application images and roll back to an earlier deployment if the current version is not stable.
+* Scalability: Software can be deployed for the first time in a scale-out manner across Pods, and deployments can be scaled in or out at any time.
+* Visibility: Identify completed, in-process, and failing deployments with status querying capabilities.
+* Time savings: Pause a deployment at any time and resume it later.
+* Version control: Update deployed Pods using newer versions of application images and roll back to an earlier deployment if the current version is not stable.
 Among other possibilities, Kubernetes simplifies a few specific deployment operations that are especially valuable to developers of modern applications. These include the following:
 
-Horizontal autoscaling. Kubernetes autoscalers automatically size a deployment’s number of Pods based on the usage of specified resources (within defined limits).
-Rolling updates. Updates to a Kubernetes deployment are orchestrated in “rolling fashion,” across the deployment’s Pods. These rolling updates are orchestrated while working with optional predefined limits on the number of Pods that can be unavailable and the number of spare Pods that may exist temporarily.
-Canary deployments. A useful pattern when deploying a new version of a deployment is to first test the new deployment in production, in parallel with the previous version, and scale up the new deployment while simultaneously scaling down the previous deployment.
+* Horizontal autoscaling : Kubernetes autoscalers automatically size a deployment’s number of Pods based on the usage of specified resources (within defined limits).
+* Rolling updates : Updates to a Kubernetes deployment are orchestrated in “rolling fashion,” across the deployment’s Pods. These rolling updates are orchestrated while working with optional predefined limits on the number of Pods that can be unavailable and the number of spare Pods that may exist temporarily.
+* Canary deployments : A useful pattern when deploying a new version of a deployment is to first test the new deployment in production, in parallel with the previous version, and scale up the new deployment while simultaneously scaling down the previous deployment.
 
-   #### Laying the foundation for cloud-native apps
+     * Laying the foundation for cloud-native apps
 ## Benefits and business value of Kubernetes ?
 
+* Outstanding community and industry support
+* Rich feature set and application support
+* Ongoing development
 
 @ Why K8S ? 
 @ Benfits of K8S to Customer ?
